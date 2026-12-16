@@ -77,10 +77,6 @@
     "Teteringsedijk 120-B27",
     "Breda",
     "21 m\u00b2",
-    "\u20ac829.00 \u00a0p.m",
-    "Total rental price: \u20ac1,077.54",
-    "Van Embdenstraat 646",
-    "Delft",
     "\u20ac823.00 \u00a0p.m",
     "Total rental price: \u20ac1,090.68",
     "Rijswijkstraat 175-G9",
@@ -109,6 +105,7 @@
     "\u20ac946.00 \u00a0p.m",
     "Total rental price: \u20ac1,250.70",
     "Jan de Oudeweg 506",
+    "Delft",
     "\u2022 Apartment \u2022 10th Floor",
     "28 m\u00b2",
     "\u20ac1,275.00 \u00a0p.m",
@@ -123,6 +120,9 @@
     "Bogardeind 219-B21",
     "Bogardeind 219-E21",
     "Bogardeind 219-A14",
+    "\u20ac1,025.00 \u00a0p.m",
+    "Total rental price: \u20ac1,303.69",
+    "Reykjavikstraat 414",
     "\u20ac1,029.00 \u00a0p.m",
     "Total rental price: \u20ac1,362.95",
     "Jan de Oudeweg 94",
@@ -139,5 +139,5 @@
     "We are Plaza Resident Services and we give you the home and freedom to live a vibrant city life.",
     "Register"
   ],
-  "checked_at": "2026-12-16T05:56:58.216572"
+  "checked_at": "2026-12-16T16:29:11.731685"
 }
